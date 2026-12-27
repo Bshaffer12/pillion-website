@@ -95,6 +95,7 @@ h1{font-size:clamp(48px,7.5vw,116px);line-height:.98}
 .person{border-top:1px solid #9aa8b4;padding-block:30px clamp(52px,6vw,96px);display:grid;grid-template-columns:4fr 8fr;gap:20px clamp(28px,7vw,120px)}
 .person:last-child{padding-bottom:0}
 .person .t{margin-top:4px;color:var(--steel-dk)}
+.face{width:148px;aspect-ratio:1;margin-bottom:22px}
 .bio p{margin:4px 0 18px;max-width:39em}
 .bio dl{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,3vw,56px);margin-top:34px;font-size:20px;line-height:1.42}
 .bio dt{color:var(--steel-dk);margin-bottom:6px}
@@ -111,6 +112,8 @@ footer p+p{margin-top:10px}
  header{flex-wrap:wrap}
  nav{width:100%;justify-content:space-between;gap:8px;font-size:clamp(14px,4.1vw,17px);white-space:nowrap}
  .two,.seats,.learn,.fields,.inv,.person{grid-template-columns:1fr}
+ .who{display:flex;align-items:center;gap:20px}
+ .face{width:104px;margin:0;flex:none}
  .inv .txt{padding-inline:max(5vw,20px)}
  .hero .photo img{object-position:62% 50%}
  .hero .photo::after{background:linear-gradient(180deg,rgba(11,13,15,.62),rgba(11,13,15,.18) 30%,rgba(11,13,15,.58) 52%,rgba(11,13,15,.92))}
@@ -190,7 +193,7 @@ footer p+p{margin-top:10px}
   </div>
   <div class="people">
     <article class="person">
-      <div><h3>Brennan Shaffer</h3><p class="t">Managing Partner</p></div>
+      <div class="who"><div class="photo face"><img src="images/brennan.jpg" width="600" height="600" alt="Brennan Shaffer" loading="lazy"></div><div><h3>Brennan Shaffer</h3><p class="t">Managing Partner</p></div></div>
       <div class="bio">
         <p>Brennan is a Partner at Breakwell, where he leads the firm&rsquo;s investment, acquisitions and development activities. He brings 8 years of experience in real estate investment and development.</p>
         <p>Previously, he was Vice President of Development at Okland Capital, the investment and development platform affiliated with Okland Construction. There he helped shape the firm&rsquo;s strategy and develop a portfolio exceeding $800 million across multifamily, hospitality, retail, office, medical office, land and mixed-use assets. He began his career at Okland Construction, helping deliver the company&rsquo;s first high-rise building in Arizona.</p>
@@ -201,7 +204,7 @@ footer p+p{margin-top:10px}
       </div>
     </article>
     <article class="person">
-      <div><h3>Jordan Nelson</h3><p class="t">Managing Partner</p></div>
+      <div class="who"><div class="photo face"><img src="images/jordan.jpg" width="600" height="600" alt="Jordan Nelson" loading="lazy"></div><div><h3>Jordan Nelson</h3><p class="t">Managing Partner</p></div></div>
       <div class="bio">
         <p>Jordan is Senior Tax Manager at a privately held corporation with more than $6 billion in annual revenue, where he leads tax strategy, planning and compliance. He brings 10 years of experience in tax, accounting and finance.</p>
         <p>Through his private practice, Nelson Tax, he advises clients across construction, manufacturing and sales, food and beverage franchises, and professional services. He began his career in public accounting at Deloitte, specializing in tax compliance and financial statement audits, and has gained hands-on real estate investment and development experience through client work and his own projects.</p>
