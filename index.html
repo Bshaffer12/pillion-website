@@ -57,16 +57,22 @@ h1{font-size:clamp(48px,7.5vw,116px);line-height:.98}
 .go svg{width:46px;height:46px;flex:none;transition:transform .25s}
 .go:hover svg{transform:translateY(4px)}
 
+.mission{background:var(--mist)}
+.mission h2{font-size:clamp(22px,2vw,29px);line-height:1.3;letter-spacing:0;color:var(--steel-dk)}
+.mission p{margin-top:clamp(20px,2.2vw,34px);font-size:clamp(27px,3.15vw,48px);line-height:1.28;letter-spacing:-.008em;text-wrap:pretty}
+
+.nb{white-space:nowrap}
 .wide{height:clamp(320px,56vw,820px)}
-.beats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,72px);padding-block:clamp(56px,7vw,110px)}
-.beats>div{border-top:1px solid var(--black);padding-top:22px}
-.beats p,.seats p,.person p{margin-top:14px;color:#3b4751}
+.seats p,.person p{margin-top:14px;color:#3b4751}
 
 .dark{background:var(--slate);color:#fff}
 .seats{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,120px);margin-top:clamp(52px,7vw,110px)}
 .seats>div{border-top:1px solid #6d7f8e;padding-top:24px}
 .seats p{color:#cdd6dd;max-width:33em}
 .seats .role{margin:0 0 6px;color:#a9b8c4}
+.learn{display:grid;grid-template-columns:7fr 5fr;gap:22px clamp(28px,7vw,120px);align-items:end;margin-top:clamp(56px,7vw,110px);border-top:1px solid #6d7f8e;padding-top:clamp(30px,3.4vw,52px)}
+.learn .big{font-size:clamp(31px,3.7vw,56px);line-height:1.14;letter-spacing:-.012em;color:#fff;text-wrap:balance}
+.learn p{color:#cdd6dd}
 
 .inv{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
 .inv .photo{min-height:clamp(340px,60vw,900px)}
@@ -97,7 +103,7 @@ footer p+p{margin-top:10px}
 @media(max-width:860px){
  header{flex-wrap:wrap}
  nav{width:100%;justify-content:space-between;gap:8px;font-size:clamp(14px,4.1vw,17px);white-space:nowrap}
- .two,.beats,.seats,.inv,.person{grid-template-columns:1fr}
+ .two,.seats,.learn,.inv,.person{grid-template-columns:1fr}
  .inv .txt{padding-inline:max(5vw,20px)}
  .hero .photo img{object-position:62% 50%}
  .hero .photo::after{background:linear-gradient(180deg,rgba(11,13,15,.62),rgba(11,13,15,.18) 30%,rgba(11,13,15,.58) 52%,rgba(11,13,15,.92))}
@@ -107,7 +113,7 @@ footer p+p{margin-top:10px}
 </style>
 </head>
 <body>
-<a class="skip" href="#name">Skip to content</a>
+<a class="skip" href="#mission">Skip to content</a>
 <div class="hero" id="top">
   <div class="photo"><img src="images/gates-pass.jpg" alt="Light trails on a winding desert road at Gates Pass, Arizona" fetchpriority="high"></div>
   <header class="w">
@@ -118,30 +124,34 @@ footer p+p{margin-top:10px}
   </header>
   <div class="w two say">
     <h1>Institutional opportunities, within reach.</h1>
-    <div><p>Pillion Capital sources, structures and manages real estate and operating business investments alongside its partners.</p>
+    <div><p>Real estate and operating business investments, made alongside our partners.</p>
     <a class="go" href="#name"><span>The story behind our name</span><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="23" cy="23" r="22"/><path d="M23 14v18M16 25l7 7 7-7"/></svg></a></div>
   </div>
 </div>
 
 <main>
+<section class="mission band" id="mission"><div class="w">
+  <h2>Our mission</h2>
+  <p>Pillion Capital expands access to institutional-quality investment opportunities traditionally available to a select few. Through our relationships, expertise, and disciplined approach, we source, structure, and manage real estate and operating business investments with a commitment to shared opportunity, aligned interests, and <span class="nb">long-term</span> value creation with our partners.</p>
+</div></section>
+
 <section class="name" id="name">
   <div class="w two band">
     <h2>A pillion is the seat behind the rider.</h2>
-    <p class="lead">It is a seat offered on trust. One person knows the road and takes the lead. The other comes along, and both arrive together. That is the kind of firm we set out to build.</p>
+    <p class="lead">The same road, the same speed, the same destination. It is a seat built on trust, and one of the best places to learn.</p>
   </div>
   <div class="photo wide"><img src="images/lake-tahoe.jpg" alt="A highway following the shoreline of Lake Tahoe" loading="lazy"></div>
-  <div class="w beats">
-    <div><h3>The same road</h3><p>Our partners invest in the opportunities we choose for ourselves.</p></div>
-    <div><h3>The same speed</h3><p>We move with discipline, and we keep our partners informed along the way.</p></div>
-    <div><h3>The same destination</h3><p>Our interests are aligned around long-term value, so we grow together.</p></div>
-  </div>
 </section>
 
 <section class="dark band" id="approach"><div class="w">
   <h2>We know both seats.</h2>
   <div class="seats">
-    <div><p class="role">Leading</p><h3>We sponsor investments</h3><p>We source, structure and manage real estate and operating business investments, and invite partners to join us.</p></div>
-    <div><p class="role">Riding along</p><h3>We invest as limited partners</h3><p>We also invest behind other sponsors we know and trust. Sitting in that seat ourselves shapes how we treat the partners in ours.</p></div>
+    <div><p class="role">Riding pillion</p><h3>We invest alongside great operators</h3><p>As a partner, we join experienced operators and investors in institutional-quality real estate and operating businesses.</p></div>
+    <div><p class="role">Leading</p><h3>We sponsor our own investments</h3><p>We source, structure and manage institutional-quality opportunities, and invite our partners to join us.</p></div>
+  </div>
+  <div class="learn">
+    <p class="big">What we learn riding pillion makes us better sponsors and operators.</p>
+    <p>We see firsthand how strong operators make decisions, and what it takes to earn a partner&rsquo;s trust. We bring both to every investment we lead.</p>
   </div>
 </div></section>
 
