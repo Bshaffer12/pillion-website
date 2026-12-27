@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pillion Capital</title>
-<meta name="description" content="Pillion Capital sources, structures and manages real estate and operating business investments alongside its partners.">
+<meta name="description" content="Pillion Capital invests across real estate, small and medium businesses and early-stage companies, alongside its partners.">
 <meta property="og:title" content="Pillion Capital">
 <meta property="og:description" content="Institutional opportunities, within reach.">
 <meta property="og:image" content="https://pillioncapital.com/images/gates-pass.jpg">
@@ -74,6 +74,11 @@ h1{font-size:clamp(48px,7.5vw,116px);line-height:.98}
 .learn .big{font-size:clamp(31px,3.7vw,56px);line-height:1.14;letter-spacing:-.012em;color:#fff;text-wrap:balance}
 .learn p{color:#cdd6dd}
 
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,72px);margin-top:clamp(52px,7vw,110px)}
+.fields>div{border-top:1px solid var(--black);padding-top:22px}
+.fields h3{text-wrap:balance}
+.fields p{margin-top:14px;color:#3b4751;max-width:24em}
+
 .inv{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
 .inv .photo{min-height:clamp(340px,60vw,900px)}
 .inv .txt{padding:clamp(72px,9vw,150px) max(5vw,20px) clamp(72px,9vw,150px) clamp(28px,6vw,110px);display:flex;flex-direction:column;justify-content:center}
@@ -84,6 +89,8 @@ h1{font-size:clamp(48px,7.5vw,116px);line-height:.98}
 .team{background:var(--mist)}
 .team h2{font-size:clamp(36px,4.6vw,68px)}
 .lead{font-size:clamp(22px,2vw,29px);line-height:1.42;color:var(--steel-dk);align-self:end}
+.why{align-self:start;padding-top:.35em}
+.why p+p{margin-top:.9em}
 .people{margin-top:clamp(52px,7vw,110px)}
 .person{border-top:1px solid #9aa8b4;padding-block:30px clamp(52px,6vw,96px);display:grid;grid-template-columns:4fr 8fr;gap:20px clamp(28px,7vw,120px)}
 .person:last-child{padding-bottom:0}
@@ -103,7 +110,7 @@ footer p+p{margin-top:10px}
 @media(max-width:860px){
  header{flex-wrap:wrap}
  nav{width:100%;justify-content:space-between;gap:8px;font-size:clamp(14px,4.1vw,17px);white-space:nowrap}
- .two,.seats,.learn,.inv,.person{grid-template-columns:1fr}
+ .two,.seats,.learn,.fields,.inv,.person{grid-template-columns:1fr}
  .inv .txt{padding-inline:max(5vw,20px)}
  .hero .photo img{object-position:62% 50%}
  .hero .photo::after{background:linear-gradient(180deg,rgba(11,13,15,.62),rgba(11,13,15,.18) 30%,rgba(11,13,15,.58) 52%,rgba(11,13,15,.92))}
@@ -120,11 +127,11 @@ footer p+p{margin-top:10px}
     <a class="logo" href="#top" aria-label="Pillion Capital, home">
       <svg viewBox="0 0 132 120" aria-hidden="true"><path d="M0 0h30l60 60-60 60H0l60-60z" fill="#8597a6"/><path d="M42 0h30l60 60-60 60H42l60-60z" fill="#fff"/></svg>
       <span><b>PILLION</b><i>CAPITAL</i></span></a>
-    <nav aria-label="Main"><a href="#name">Our name</a><a href="#approach">Approach</a><a href="#investments">Investments</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#name">Our name</a><a href="#approach">Approach</a><a href="#focus">Investments</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
   </header>
   <div class="w two say">
     <h1>Institutional opportunities, within reach.</h1>
-    <div><p>Real estate and operating business investments, made alongside our partners.</p>
+    <div><p>Investing across real estate, small and medium businesses and early-stage companies, alongside our partners.</p>
     <a class="go" href="#name"><span>The story behind our name</span><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="23" cy="23" r="22"/><path d="M23 14v18M16 25l7 7 7-7"/></svg></a></div>
   </div>
 </div>
@@ -132,13 +139,16 @@ footer p+p{margin-top:10px}
 <main>
 <section class="mission band" id="mission"><div class="w">
   <h2>Our mission</h2>
-  <p>Pillion Capital expands access to institutional-quality investment opportunities traditionally available to a select few. Through our relationships, expertise, and disciplined approach, we source, structure, and manage real estate and operating business investments with a commitment to shared opportunity, aligned interests, and <span class="nb">long-term</span> value creation with our partners.</p>
+  <p>Pillion Capital expands access to institutional-quality investment opportunities traditionally available to a select few. Through our relationships, expertise, and disciplined approach, we source, structure, and manage investments across real estate, small and medium businesses, and early-stage companies, with a commitment to shared opportunity, aligned interests, and <span class="nb">long-term</span> value creation with our partners.</p>
 </div></section>
 
 <section class="name" id="name">
   <div class="w two band">
     <h2>A pillion is the seat behind the rider.</h2>
-    <p class="lead">The same road, the same speed, the same destination. It is a seat built on trust, and one of the best places to learn.</p>
+    <div class="lead why">
+      <p>The word began with a cushion set behind the saddle, so that a second person could share the ride.</p>
+      <p>We chose it because it describes how we invest. Sometimes we lead, and sometimes we ride behind operators we trust. Either way, everyone travels the same road, at the same speed, to the same destination.</p>
+    </div>
   </div>
   <div class="photo wide"><img src="images/lake-tahoe.jpg" alt="A highway following the shoreline of Lake Tahoe" loading="lazy"></div>
 </section>
@@ -146,7 +156,7 @@ footer p+p{margin-top:10px}
 <section class="dark band" id="approach"><div class="w">
   <h2>We know both seats.</h2>
   <div class="seats">
-    <div><p class="role">Riding pillion</p><h3>We invest alongside great operators</h3><p>As a partner, we join experienced operators and investors in institutional-quality real estate and operating businesses.</p></div>
+    <div><p class="role">Riding pillion</p><h3>We invest alongside great operators</h3><p>As a partner, we join experienced operators and investors in institutional-quality opportunities, in real estate and beyond.</p></div>
     <div><p class="role">Leading</p><h3>We sponsor our own investments</h3><p>We source, structure and manage institutional-quality opportunities, and invite our partners to join us.</p></div>
   </div>
   <div class="learn">
@@ -155,12 +165,21 @@ footer p+p{margin-top:10px}
   </div>
 </div></section>
 
+<section class="band" id="focus"><div class="w">
+  <h2>Where we invest.</h2>
+  <div class="fields">
+    <div><h3>Real estate</h3><p>Acquisitions and development across property types.</p></div>
+    <div><h3>Small and medium businesses</h3><p>Operating companies led by people who know their business well.</p></div>
+    <div><h3>Early-stage companies</h3><p>Young businesses with capable founders and room to grow.</p></div>
+  </div>
+</div></section>
+
 <section class="inv" id="investments">
   <div class="photo"><img src="images/phoenix.jpg" alt="Downtown Phoenix at sunset" loading="lazy"></div>
   <div class="txt">
     <p class="four">4</p>
     <h2>Quality investments, each built on a relationship.</h2>
-    <p class="more">Across real estate and early-stage operating businesses, every investment we have made began with people we know and was held to an institutional standard.</p>
+    <p class="more">From real estate to early-stage small and medium businesses, every investment we have made began with people we know and was held to an institutional standard.</p>
   </div>
 </section>
 
