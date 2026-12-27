@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pillion Capital</title>
+<meta name="description" content="Pillion Capital sources, structures and manages real estate and operating business investments alongside its partners.">
+<meta property="og:title" content="Pillion Capital">
+<meta property="og:description" content="Institutional opportunities, within reach.">
+<meta property="og:image" content="https://pillioncapital.com/images/gates-pass.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pillioncapital.com/">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="canonical" href="https://pillioncapital.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap">
+<style>
+/* Calibri Light where the visitor has it; Lato Light, its closest free relative, everywhere else */
+@font-face{font-family:"Pillion";src:local("Calibri Light"),local("Calibri-Light")}
+:root{--black:#0b0d0f;--slate:#26313b;--steel:#8597a6;--steel-dk:#506272;--mist:#eceff1;--line:#c9d0d6;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--black);font:300 22px/1.5 Pillion,Lato,"Segoe UI Light",sans-serif;font-size-adjust:.466;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,dt{margin:0;font-weight:300}
+h1,h2{line-height:1.06;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(38px,5.2vw,76px)}
+h3{font-size:clamp(27px,2.5vw,36px);line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+.w{width:min(1320px,100% - max(10vw,40px));margin-inline:auto}
+.band{padding-block:clamp(88px,12vw,190px)}
+.two{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,7vw,120px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:20;background:#fff;color:var(--black);padding:10px 16px}
+/* photographs are toned to one blue-grey */
+.photo{background:#7f8a93;overflow:hidden;isolation:isolate}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity}
+
+.hero{position:relative;background:var(--black);color:#fff;min-height:max(620px,100svh);display:flex;flex-direction:column}
+.hero .photo{position:absolute;inset:0}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,13,15,.62),rgba(11,13,15,.12) 34%,rgba(11,13,15,.34) 58%,rgba(11,13,15,.9))}
+header,.hero .say{position:relative;z-index:1}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;padding-block:clamp(22px,3vw,40px)}
+.logo{display:flex;align-items:center;gap:15px;text-decoration:none;line-height:1}
+.logo svg{width:36px;flex:none}
+.logo b{display:block;font-weight:300;font-size:26px;letter-spacing:.2em}
+.logo i{display:block;font-style:normal;font-size:12.5px;letter-spacing:.5em;margin-top:5px;color:#cdd5dc}
+nav{display:flex;gap:clamp(18px,3vw,46px);font-size:20px}
+nav a{text-decoration:none;padding-block:11px}
+nav a:hover,.go:hover span{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+.say{margin-top:auto;padding-block:80px clamp(48px,6vw,92px);align-items:end}
+h1{font-size:clamp(48px,7.5vw,116px);line-height:.98}
+.say p{font-size:clamp(20px,1.7vw,25px);line-height:1.45;color:#e3e8ec}
+
+.go{display:inline-flex;align-items:center;gap:18px;margin-top:30px;min-height:48px;text-decoration:none;font-size:20px}
+.go svg{width:46px;height:46px;flex:none;transition:transform .25s}
+.go:hover svg{transform:translateY(4px)}
+
+.wide{height:clamp(320px,56vw,820px)}
+.beats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,72px);padding-block:clamp(56px,7vw,110px)}
+.beats>div{border-top:1px solid var(--black);padding-top:22px}
+.beats p,.seats p,.person p{margin-top:14px;color:#3b4751}
+
+.dark{background:var(--slate);color:#fff}
+.seats{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,120px);margin-top:clamp(52px,7vw,110px)}
+.seats>div{border-top:1px solid #6d7f8e;padding-top:24px}
+.seats p{color:#cdd6dd;max-width:33em}
+.seats .role{margin:0 0 6px;color:#a9b8c4}
+
+.inv{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.inv .photo{min-height:clamp(340px,60vw,900px)}
+.inv .txt{padding:clamp(72px,9vw,150px) max(5vw,20px) clamp(72px,9vw,150px) clamp(28px,6vw,110px);display:flex;flex-direction:column;justify-content:center}
+.inv h2{font-size:clamp(36px,4.2vw,62px)}
+.four{font-size:clamp(150px,19vw,300px);line-height:.8;letter-spacing:-.04em;margin:0 0 clamp(28px,3vw,48px) -.04em}
+.more{margin-top:26px;color:#3b4751;max-width:31em}
+
+.team{background:var(--mist)}
+.team h2{font-size:clamp(36px,4.6vw,68px)}
+.lead{font-size:clamp(22px,2vw,29px);line-height:1.42;color:var(--steel-dk);align-self:end}
+.people{margin-top:clamp(52px,7vw,110px)}
+.person{border-top:1px solid #9aa8b4;padding-block:30px clamp(52px,6vw,96px);display:grid;grid-template-columns:4fr 8fr;gap:20px clamp(28px,7vw,120px)}
+.person:last-child{padding-bottom:0}
+.person .t{margin-top:4px;color:var(--steel-dk)}
+.bio p{margin:4px 0 18px;max-width:39em}
+.bio dl{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,3vw,56px);margin-top:34px;font-size:20px;line-height:1.42}
+.bio dt{color:var(--steel-dk);margin-bottom:6px}
+.bio dd+dd{margin-top:10px}
+
+.end{background:var(--black);color:#fff}
+.end .band{padding-bottom:clamp(72px,9vw,140px)}
+.mail{font-size:clamp(25px,2.7vw,40px);text-decoration-thickness:1px;text-underline-offset:.25em;text-decoration-color:var(--steel)}
+.end .two p{color:#cdd6dd;margin-bottom:26px}
+footer{border-top:1px solid #333d46;padding-block:34px 52px;color:#a5b1bb;font-size:17px;line-height:1.55}
+footer p+p{margin-top:10px}
+
+@media(max-width:860px){
+ header{flex-wrap:wrap}
+ nav{width:100%;justify-content:space-between;gap:8px;font-size:clamp(14px,4.1vw,17px);white-space:nowrap}
+ .two,.beats,.seats,.inv,.person{grid-template-columns:1fr}
+ .inv .txt{padding-inline:max(5vw,20px)}
+ .hero .photo img{object-position:62% 50%}
+ .hero .photo::after{background:linear-gradient(180deg,rgba(11,13,15,.62),rgba(11,13,15,.18) 30%,rgba(11,13,15,.58) 52%,rgba(11,13,15,.92))}
+}
+@media(max-width:560px){.bio dl{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#name">Skip to content</a>
+<div class="hero" id="top">
+  <div class="photo"><img src="images/gates-pass.jpg" alt="Light trails on a winding desert road at Gates Pass, Arizona" fetchpriority="high"></div>
+  <header class="w">
+    <a class="logo" href="#top" aria-label="Pillion Capital, home">
+      <svg viewBox="0 0 132 120" aria-hidden="true"><path d="M0 0h30l60 60-60 60H0l60-60z" fill="#8597a6"/><path d="M42 0h30l60 60-60 60H42l60-60z" fill="#fff"/></svg>
+      <span><b>PILLION</b><i>CAPITAL</i></span></a>
+    <nav aria-label="Main"><a href="#name">Our name</a><a href="#approach">Approach</a><a href="#investments">Investments</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  </header>
+  <div class="w two say">
+    <h1>Institutional opportunities, within reach.</h1>
+    <div><p>Pillion Capital sources, structures and manages real estate and operating business investments alongside its partners.</p>
+    <a class="go" href="#name"><span>The story behind our name</span><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="23" cy="23" r="22"/><path d="M23 14v18M16 25l7 7 7-7"/></svg></a></div>
+  </div>
+</div>
+
+<main>
+<section class="name" id="name">
+  <div class="w two band">
+    <h2>A pillion is the seat behind the rider.</h2>
+    <p class="lead">It is a seat offered on trust. One person knows the road and takes the lead. The other comes along, and both arrive together. That is the kind of firm we set out to build.</p>
+  </div>
+  <div class="photo wide"><img src="images/lake-tahoe.jpg" alt="A highway following the shoreline of Lake Tahoe" loading="lazy"></div>
+  <div class="w beats">
+    <div><h3>The same road</h3><p>Our partners invest in the opportunities we choose for ourselves.</p></div>
+    <div><h3>The same speed</h3><p>We move with discipline, and we keep our partners informed along the way.</p></div>
+    <div><h3>The same destination</h3><p>Our interests are aligned around long-term value, so we grow together.</p></div>
+  </div>
+</section>
+
+<section class="dark band" id="approach"><div class="w">
+  <h2>We know both seats.</h2>
+  <div class="seats">
+    <div><p class="role">Leading</p><h3>We sponsor investments</h3><p>We source, structure and manage real estate and operating business investments, and invite partners to join us.</p></div>
+    <div><p class="role">Riding along</p><h3>We invest as limited partners</h3><p>We also invest behind other sponsors we know and trust. Sitting in that seat ourselves shapes how we treat the partners in ours.</p></div>
+  </div>
+</div></section>
+
+<section class="inv" id="investments">
+  <div class="photo"><img src="images/phoenix.jpg" alt="Downtown Phoenix at sunset" loading="lazy"></div>
+  <div class="txt">
+    <p class="four">4</p>
+    <h2>Quality investments, each built on a relationship.</h2>
+    <p class="more">Across real estate and early-stage operating businesses, every investment we have made began with people we know and was held to an institutional standard.</p>
+  </div>
+</section>
+
+<section class="team band" id="team"><div class="w">
+  <div class="two">
+    <h2>Two disciplines, one firm.</h2>
+    <p class="lead">Pillion Capital is led by Managing Partners Brennan Shaffer and Jordan Nelson from Phoenix, Arizona. Their distinct but complementary backgrounds form the foundation of how we invest.</p>
+  </div>
+  <div class="people">
+    <article class="person">
+      <div><h3>Brennan Shaffer</h3><p class="t">Managing Partner</p></div>
+      <div class="bio">
+        <p>Brennan is a Partner at Breakwell, where he leads the firm&rsquo;s investment, acquisitions and development activities. He brings 8 years of experience in real estate investment and development.</p>
+        <p>Previously, he was Vice President of Development at Okland Capital, the investment and development platform affiliated with Okland Construction. There he helped shape the firm&rsquo;s strategy and develop a portfolio exceeding $800 million across multifamily, hospitality, retail, office, medical office, land and mixed-use assets. He began his career at Okland Construction, helping deliver the company&rsquo;s first high-rise building in Arizona.</p>
+        <dl>
+          <div><dt>Expertise</dt><dd>Deal sourcing, joint venture structuring, entitlements, construction, leasing, financing and dispositions</dd></div>
+          <div><dt>Education</dt><dd>Master of Real Estate Development, Arizona State University, W. P. Carey School of Business</dd><dd>Bachelor&rsquo;s, Construction Management, Brigham Young University</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="person">
+      <div><h3>Jordan Nelson</h3><p class="t">Managing Partner</p></div>
+      <div class="bio">
+        <p>Jordan is Senior Tax Manager at a privately held corporation with more than $6 billion in annual revenue, where he leads tax strategy, planning and compliance. He brings 10 years of experience in tax, accounting and finance.</p>
+        <p>Through his private practice, Nelson Tax, he advises clients across construction, manufacturing and sales, food and beverage franchises, and professional services. He began his career in public accounting at Deloitte, specializing in tax compliance and financial statement audits, and has gained hands-on real estate investment and development experience through client work and his own projects.</p>
+        <dl>
+          <div><dt>Expertise</dt><dd>Tax planning, entity structuring, compliance, accounting and advisory</dd></div>
+          <div><dt>Education and licensure</dt><dd>Bachelor&rsquo;s, Accounting, Brigham Young University, Marriott School of Business</dd><dd>Certified Public Accountant, licensed in Arizona</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</div></section>
+<div class="photo wide road"><img src="images/adirondacks.jpg" alt="A road beside a dark lake in the Adirondacks, seen from above" loading="lazy"></div>
+</main>
+
+<div class="end" id="contact">
+  <section class="w two band">
+    <h2>Start a conversation.</h2>
+    <div><p>We welcome questions about who we are and what we are building.</p>
+    <a class="mail" href="mailto:info@pillioncapital.com">info@pillioncapital.com</a></div>
+  </section>
+  <footer class="w"><p>&copy; 2026 Pillion Capital. Phoenix, Arizona.</p>
+    <p>This website is for informational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Any offering is made only through definitive offering documents to eligible investors. Private investments involve risk, including the possible loss of principal. Past performance does not guarantee future results. Experience described in the partners&rsquo; biographies includes work performed at other firms and does not represent investments made by Pillion Capital.</p></footer>
+</div>
+</body>
+</html>
